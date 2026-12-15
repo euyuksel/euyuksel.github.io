@@ -42,7 +42,7 @@ APPS = [
     },
     {
         "id": "vize-sayac", "name": "Vize Gün Sayacı", "pkg": "com.euyuksel.vizesayac", "live": False,
-        "langs": "TR", "privacy": "https://euyuksel.github.io/vize-sayac/gizlilik.html",
+        "langs": "TR", "privacy": "apps/vize-sayac/gizlilik.html",
         "tag": {"tr": "Schengen 90/180", "de": "Schengen 90/180", "en": "Schengen 90/180"},
         "desc": {
             "tr": "Schengen'de kaç gün hakkın kaldığını, en geç çıkış tarihini ve planladığın seyahatin kurala uyup uymadığını hesaplar.",
