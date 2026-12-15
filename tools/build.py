@@ -288,7 +288,7 @@ PAGE = f"""<!DOCTYPE html>
   <div class="wrap foot-in">
     <span>© <span id="year">2026</span> Zuga Labs</span>
     <nav>
-      <a href="impressum.html">{t("footImpressum")}</a>
+      <a href="impressum.html" rel="nofollow">{t("footImpressum")}</a>
       <a href="datenschutz.html">{t("footPrivacy")}</a>
     </nav>
   </div>
