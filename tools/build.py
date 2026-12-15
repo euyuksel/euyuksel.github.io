@@ -111,7 +111,6 @@ T = {
                  "en": "From exam prep to Schengen day counting, from citizenship applications to caring for family at home: Zuga Labs builds apps for the small but important tasks of life in Germany and Türkiye."},
     "heroCta": {"tr": "Uygulamaları gör", "de": "Apps ansehen", "en": "See the apps"},
     "heroPlay": {"tr": "Google Play'de", "de": "Bei Google Play", "en": "On Google Play"},
-    "zugaNote": {"tr": "Zuga, Lazcada “deniz” demek.", "de": "„Zuga“ heißt auf Lasisch „Meer“.", "en": "“Zuga” means “sea” in Laz."},
     "p1t": {"tr": "Hesap gerekmez", "de": "Kein Konto nötig", "en": "No account needed"},
     "p1d": {"tr": "İndir ve kullan. Kayıt, giriş ya da şifre yok.",
             "de": "Installieren und loslegen. Keine Registrierung, kein Login.",
@@ -133,9 +132,9 @@ T = {
     "privacy": {"tr": "Gizlilik", "de": "Datenschutz", "en": "Privacy"},
     "privacyInApp": {"tr": "Gizlilik metni uygulama içinde", "de": "Datenschutz in der App", "en": "Privacy policy in the app"},
     "aboutTitle": {"tr": "Hakkımızda", "de": "Über uns", "en": "About"},
-    "aboutText": {"tr": "Zuga Labs, Almanya'da yaşayan bir geliştiricinin bağımsız uygulama stüdyosu. Adını Karadeniz'den alıyor: Lazcada zuga “deniz” demek. Her uygulama tek bir işi iyi yapmak için tasarlanır; reklamlar sade tutulur, isteyen tek seferlik bir satın alımla reklamsız kullanır.",
-                  "de": "Zuga Labs ist das unabhängige App-Studio eines Entwicklers aus Deutschland. Der Name kommt vom Schwarzen Meer: Auf Lasisch heißt zuga „Meer“. Jede App soll eine Aufgabe gut erledigen. Werbung bleibt zurückhaltend, und wer möchte, schaltet sie mit einem einmaligen Kauf ab.",
-                  "en": "Zuga Labs is the independent app studio of a developer based in Germany. The name comes from the Black Sea: in Laz, zuga means “sea”. Each app aims to do one job well. Ads stay low-key, and a one-time purchase removes them."},
+    "aboutText": {"tr": "Zuga Labs, Almanya'da yaşayan bir geliştiricinin bağımsız uygulama stüdyosu. Her uygulama tek bir işi iyi yapmak için tasarlanır; reklamlar sade tutulur, isteyen tek seferlik bir satın alımla reklamsız kullanır.",
+                  "de": "Zuga Labs ist das unabhängige App-Studio eines Entwicklers aus Deutschland. Jede App soll eine Aufgabe gut erledigen. Werbung bleibt zurückhaltend, und wer möchte, schaltet sie mit einem einmaligen Kauf ab.",
+                  "en": "Zuga Labs is the independent app studio of a developer based in Germany. Each app aims to do one job well. Ads stay low-key, and a one-time purchase removes them."},
     "contactTitle": {"tr": "İletişim", "de": "Kontakt", "en": "Contact"},
     "contactText": {"tr": "Bir hata mı buldun, bir fikrin mi var? Yaz, her mesajı okuyoruz.",
                     "de": "Fehler gefunden oder eine Idee? Schreib uns, wir lesen jede Nachricht.",
@@ -240,7 +239,6 @@ PAGE = f"""<!DOCTYPE html>
           <a class="btn btn-primary" href="#apps">{t("heroCta")}</a>
           {play_hero}
         </div>
-        {t("zugaNote", "p", ' class="zuga-note"')}
       </div>
       <div class="hero-phones" aria-hidden="true">
         <img src="img/apps/vize-sayac.webp" alt="" class="ph ph-1">

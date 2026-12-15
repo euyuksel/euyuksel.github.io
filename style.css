@@ -36,7 +36,6 @@ h2{font-size:clamp(1.6rem,3vw,2.1rem);margin-bottom:.4rem}
 .hero h1{font-size:clamp(2.2rem,5vw,3.6rem);margin-bottom:18px}
 .lead{font-size:1.12rem;color:#cfe6e9;max-width:36em;margin:0 0 28px}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px}
-.zuga-note{margin:28px 0 0;color:#9fc7cc;font-size:.92rem;font-style:italic}
 .hero-phones{position:relative;height:440px}
 .ph{position:absolute;width:200px;border-radius:26px;border:6px solid #0b1a20;box-shadow:0 30px 60px rgba(0,0,0,.4)}
 .ph-1{left:6%;top:30px;transform:rotate(-8deg)}
