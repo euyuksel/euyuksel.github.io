@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 # Google Play geliştirici sayfası (geliştirici adı "Zuga Labs").
 PLAY_DEV = "https://play.google.com/store/apps/developer?id=Zuga+Labs"
 # İletişim e-postası. Boşsa iletişim kutusunda yalnızca Play bağlantısı görünür.
-CONTACT_EMAIL = ""
+CONTACT_EMAIL = "euyuksel@gmail.com"
 
 # live=True olan uygulamalarda "Google Play" düğmesi, diğerlerinde "Yakında" görünür.
 APPS = [
