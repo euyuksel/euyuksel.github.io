@@ -13,13 +13,15 @@ ROOT = Path(__file__).resolve().parent.parent
 
 # Google Play geliştirici sayfası (geliştirici adı "Zuga Labs").
 PLAY_DEV = "https://play.google.com/store/apps/developer?id=Zuga+Labs"
+# Play'de herkese açık en az bir uygulama olunca True yapın (yoksa sayfa 404 verir).
+PLAY_DEV_LIVE = False
 # İletişim e-postası. Boşsa iletişim kutusunda yalnızca Play bağlantısı görünür.
 CONTACT_EMAIL = "euyuksel@gmail.com"
 
 # live=True olan uygulamalarda "Google Play" düğmesi, diğerlerinde "Yakında" görünür.
 APPS = [
     {
-        "id": "sinav-sayac", "name": "Sınava Kaç Gün", "pkg": "com.euyuksel.sinavsayac", "live": True,
+        "id": "sinav-sayac", "name": "Sınava Kaç Gün", "pkg": "com.euyuksel.sinavsayac", "live": False,
         "langs": "TR", "privacy": "https://euyuksel.github.io/sinav-sayac-web/gizlilik.html",
         "tag": {"tr": "Sınav geri sayımı", "de": "Prüfungs-Countdown", "en": "Exam countdown"},
         "desc": {
@@ -39,7 +41,7 @@ APPS = [
         },
     },
     {
-        "id": "vize-sayac", "name": "Vize Gün Sayacı", "pkg": "com.euyuksel.vizesayac", "live": True,
+        "id": "vize-sayac", "name": "Vize Gün Sayacı", "pkg": "com.euyuksel.vizesayac", "live": False,
         "langs": "TR", "privacy": "https://euyuksel.github.io/vize-sayac/gizlilik.html",
         "tag": {"tr": "Schengen 90/180", "de": "Schengen 90/180", "en": "Schengen 90/180"},
         "desc": {
@@ -123,9 +125,9 @@ T = {
             "de": "Deutsch, Türkisch und wo es hilft auch Englisch, Arabisch und Russisch.",
             "en": "German, Turkish and, where it helps, English, Arabic and Russian."},
     "appsTitle": {"tr": "Uygulamalar", "de": "Apps", "en": "Apps"},
-    "appsLead": {"tr": "Hepsi Android için. Bazıları yayında, bazıları yolda.",
-                 "de": "Alle für Android. Einige sind schon da, andere unterwegs.",
-                 "en": "All for Android. Some are live, others are on the way."},
+    "appsLead": {"tr": "Hepsi Android için ve çok yakında Google Play'de.",
+                 "de": "Alle für Android und bald bei Google Play.",
+                 "en": "All for Android, coming soon to Google Play."},
     "play": {"tr": "Google Play", "de": "Google Play", "en": "Google Play"},
     "soon": {"tr": "Yakında", "de": "Bald verfügbar", "en": "Coming soon"},
     "privacy": {"tr": "Gizlilik", "de": "Datenschutz", "en": "Privacy"},
@@ -193,6 +195,11 @@ LOGO = """<svg class="logo" viewBox="0 0 48 48" aria-hidden="true">
 contact_mail = (f'<a class="btn btn-primary" href="mailto:{CONTACT_EMAIL}">{html.escape(CONTACT_EMAIL)}</a>'
                 if CONTACT_EMAIL else "")
 
+play_hero = (f'<a class="btn btn-ghost" href="{PLAY_DEV}" rel="noopener">{PLAY_SVG}{t("heroPlay")}</a>'
+             if PLAY_DEV_LIVE else "")
+play_contact = (f'<a class="btn btn-ghost" href="{PLAY_DEV}" rel="noopener">{PLAY_SVG}{t("contactPlay")}</a>'
+                if PLAY_DEV_LIVE else "")
+
 PAGE = f"""<!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -231,7 +238,7 @@ PAGE = f"""<!DOCTYPE html>
         {t("heroLead", "p", ' class="lead"')}
         <div class="hero-cta">
           <a class="btn btn-primary" href="#apps">{t("heroCta")}</a>
-          <a class="btn btn-ghost" href="{PLAY_DEV}" rel="noopener">{PLAY_SVG}{t("heroPlay")}</a>
+          {play_hero}
         </div>
         {t("zugaNote", "p", ' class="zuga-note"')}
       </div>
@@ -273,7 +280,7 @@ PAGE = f"""<!DOCTYPE html>
       </div>
       <div class="contact-actions">
         {contact_mail}
-        <a class="btn btn-ghost" href="{PLAY_DEV}" rel="noopener">{PLAY_SVG}{t("contactPlay")}</a>
+        {play_contact}
       </div>
     </div>
   </section>
