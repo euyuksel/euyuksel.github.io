@@ -16,7 +16,7 @@ PLAY_DEV = "https://play.google.com/store/apps/developer?id=Zuga+Labs"
 # Play'de herkese açık en az bir uygulama olunca True yapın (yoksa sayfa 404 verir).
 PLAY_DEV_LIVE = False
 # İletişim e-postası. Boşsa iletişim kutusunda yalnızca Play bağlantısı görünür.
-CONTACT_EMAIL = "euyuksel@gmail.com"
+CONTACT_EMAIL = "zugalabs@gmail.com"
 
 # live=True olan uygulamalarda "Google Play" düğmesi, diğerlerinde "Yakında" görünür.
 APPS = [
